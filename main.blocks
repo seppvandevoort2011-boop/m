@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="DtP#V%fo6L`FsSTNoB2x">serial data</variable></variables><block type="pxt-on-start" id="wBS@7s#f.UmJlcPZKh;X" x="57" y="-190"><statement name="HANDLER"><block type="serial_redirect_to_usb" id="Sr]x#sTwEUMW-9;s)yP*"></block></statement></block><block type="serial_on_data_received" id="rj3Ua*F:g:(R?c2,OCc5" x="0" y="0"><value name="delimiters"><shadow type="serial_delimiter_conv" id="m]s!Y[o#-cd=^RKm^g+f"><field name="del">Delimiters.NewLine</field></shadow></value><statement name="HANDLER"><block type="variables_set" id="px.fi=fd=t!CjqK[v=uR"><field name="VAR" id="DtP#V%fo6L`FsSTNoB2x">serial data</field><value name="VALUE"><shadow type="math_number" id="vk-mAq5/{JUB?J:8QDha"><field name="NUM">0</field></shadow><block type="serial_read_until" id="d.ke3qhPeN$g4FmE#K|{"><value name="delimiter"><shadow type="serial_delimiter_conv" id="Z,B{Zc?Xq|OU8oVCFw+["><field name="del">Delimiters.NewLine</field></shadow></value></block></value><next><block type="controls_if" id="r}_@8F1Y[z}-FnceAbSQ"><mutation elseif="2"></mutation><value name="IF0"><shadow type="logic_boolean" id="pq#m,Q$s-}#Qfxlk~Uf7"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="[S[*gOjlZeSBA$K#N,@`"><field name="OP">EQ</field><value name="A"><shadow type="text" id="KiNQ/bE+.#3Y8UvNZf^D"><field name="TEXT"></field></shadow><block type="variables_get" id="mnAC1;%]X,(gzkR2z#MF"><field name="VAR" id="DtP#V%fo6L`FsSTNoB2x">serial data</field></block></value><value name="B"><shadow type="text" id="fl`A$1?F@R3-m4GtTPN/"><field name="TEXT">omhoog</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="`/A+w3SR`u0fV;S4a:{~"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . . # . . 
+        . # # # . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="T!{l#jP02,5Ya*bG/EP{"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="a6QDg]`D)rn8E-t8ne1d"><field name="OP">EQ</field><value name="A"><shadow type="text" id="AZ=0dD7s@^XP7r?f3VQs"><field name="TEXT"></field></shadow><block type="variables_get" id="ga}Gvj:)Fv$@h={]Tpnf"><field name="VAR" id="DtP#V%fo6L`FsSTNoB2x">serial data</field></block></value><value name="B"><shadow type="text" id="=nkpnd}%(hC]vSE%WpgA"><field name="TEXT">rechts</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="7zj.vT0yd4k]OMt$zBxl"><field name="LEDS">`
+        . . . . . 
+        . # . . . 
+        . # # # . 
+        . # . . . 
+        . . . . .
+        `</field></block></statement><value name="IF2"><shadow type="logic_boolean" id="tla})$?RHR=0c[pw$9,T"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="O)-sV$4znrP[Cn6?nAl,"><field name="OP">EQ</field><value name="A"><shadow type="text" id="1$UcJWxHz}O.c7!K*l9]"><field name="TEXT"></field></shadow><block type="variables_get" id="y!zMC$/ZS~U4I(5GA$(}"><field name="VAR" id="DtP#V%fo6L`FsSTNoB2x">serial data</field></block></value><value name="B"><shadow type="text" id=";uEY]*C/@PS!Y#63`?R^"><field name="TEXT">links</field></shadow></value></block></value><statement name="DO2"><block type="device_show_leds" id="1@`wMKf#wL^BbB9!/_Xz"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . # # # . 
+        . . . # . 
+        . . . . .
+        `</field></block></statement></block></next></block></statement></block></xml>
